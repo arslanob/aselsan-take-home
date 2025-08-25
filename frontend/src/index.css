@@ -1,0 +1,14 @@
+/* src/index.css — wipe Vite's dark defaults */
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+
+/* Light background + good base text color */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+body {
+  background: #f7f9fc;   /* soft light */
+  color: #111;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
